@@ -1,0 +1,250 @@
+# depslib dependency file v1.0
+1681390153 source:e:\exam\lthtm\http client\source-lab\cli.cpp
+	<iostream>
+	<sstream>
+	"cli.h"
+
+1647603059 e:\exam\lthtm\http client\source-lab\cli.h
+	<string>
+
+1639304354 source:e:\exam\lthtm\http client\source-lab\socket.cpp
+	"socket.h"
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	<errno.h>
+
+1637042252 e:\exam\lthtm\http client\source-lab\socket.h
+	<string>
+	<exception>
+
+1681624073 source:e:\exam\lthtm\http client\source-lab\httpcli.cpp
+	"httpcli.h"
+	<iostream>
+
+1681623763 e:\exam\lthtm\http client\source-lab\httpcli.h
+	"cli.h"
+	"tcpsocket.h"
+	"httpclient.h"
+
+1639462546 e:\exam\lthtm\http client\source-lab\tcpsocket.h
+	"socket.h"
+
+1681624149 e:\exam\lthtm\http client\source-lab\httpclient.h
+	"tcpclient.h"
+
+1639549424 e:\exam\lthtm\http client\source-lab\tcpclient.h
+	"tcpsocket.h"
+	<fstream>
+
+1681624104 source:e:\exam\lthtm\http client\source-lab\httpclient.cpp
+	"httpclient.h"
+	<iostream>
+
+1639661342 source:e:\exam\lthtm\http client\source-lab\tcpclient.cpp
+	"tcpclient.h"
+	<iostream>
+	<fstream>
+
+1681390153 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\cli.cpp
+	<iostream>
+	<sstream>
+	"cli.h"
+
+1647603059 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\cli.h
+	<string>
+
+1681624104 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\httpclient.cpp
+	"httpclient.h"
+	<iostream>
+
+1681624149 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\httpclient.h
+	"tcpclient.h"
+
+1639549424 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\tcpclient.h
+	"tcpsocket.h"
+	<fstream>
+
+1639462546 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\tcpsocket.h
+	"socket.h"
+
+1637042252 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\socket.h
+	<string>
+	<exception>
+
+1761474100 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\main.cpp
+	<iostream>
+	"httpcli.h"
+
+1761474000 i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\httpcli.h
+	"cli.h"
+	"tcpsocket.h"
+	"httpclient.h"
+
+1761474148 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\socket.cpp
+	"socket.h"
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	<errno.h>
+
+1639661342 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\tcpclient.cpp
+	"tcpclient.h"
+	<iostream>
+	<fstream>
+
+1639462688 source:i:\my drive\teaching\lap trinh he thong mang\2025-2026\sample code\client\httpclient\tcpsocket.cpp
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	<errno.h>
+	"tcpsocket.h"
+
+1762782194 source:d:\evolrehtona\downloads\project\httpclient\httpclient\cli.cpp
+	<iostream>
+	<sstream>
+	"cli.h"
+
+1762797279 d:\evolrehtona\downloads\project\httpclient\httpclient\cli.h
+	<string>
+
+1762795696 source:d:\evolrehtona\downloads\project\httpclient\httpclient\httpclient.cpp
+	"httpclient.h"
+	<iostream>
+	<string.h>
+
+1762788285 d:\evolrehtona\downloads\project\httpclient\httpclient\httpclient.h
+	"tcpclient.h"
+
+1762781749 d:\evolrehtona\downloads\project\httpclient\httpclient\tcpclient.h
+	"tcpsocket.h"
+
+1639462546 d:\evolrehtona\downloads\project\httpclient\httpclient\tcpsocket.h
+	"socket.h"
+
+1762781683 d:\evolrehtona\downloads\project\httpclient\httpclient\socket.h
+	<string>
+	<exception>
+
+1762782194 source:d:\evolrehtona\downloads\project\httpclient\httpclient\tcpclient.cpp
+	"tcpclient.h"
+	<iostream>
+
+1762782313 source:d:\evolrehtona\downloads\project\httpclient\httpclient\tcpsocket.cpp
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	"tcpsocket.h"
+
+1762781991 source:d:\evolrehtona\downloads\project\httpclient\httpclient\main.cpp
+	"httpcli.h"
+
+1762796339 d:\evolrehtona\downloads\project\httpclient\httpclient\httpcli.h
+	"cli.h"
+	"httpclient.h"
+
+1762781977 source:d:\evolrehtona\downloads\project\httpclient\httpclient\socket.cpp
+	"socket.h"
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+
+1762788735 source:d:\evolrehtona\downloads\project\httpclient\httpclient\httpcli.cpp
+	"httpcli.h"
+	<iostream>
+
+1762796752 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\httpcli.cpp
+	"httpcli.h"
+	<iostream>
+
+1762796338 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\httpcli.h
+	"cli.h"
+	"httpclient.h"
+
+1762797278 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\cli.h
+	<string>
+
+1762788284 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\httpclient.h
+	"tcpclient.h"
+
+1762781748 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\tcpclient.h
+	"tcpsocket.h"
+
+1639462546 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\tcpsocket.h
+	"socket.h"
+
+1762781682 d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\socket.h
+	<string>
+	<exception>
+
+1762795696 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\httpclient.cpp
+	"httpclient.h"
+	<iostream>
+	<string.h>
+
+1762781990 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\main.cpp
+	"httpcli.h"
+
+1762781976 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\socket.cpp
+	"socket.h"
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+
+1762782194 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\tcpclient.cpp
+	"tcpclient.h"
+	<iostream>
+
+1762782312 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\tcpsocket.cpp
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	"tcpsocket.h"
+
+1762797322 source:d:\evolrehtona\downloads\project\httpclient\httpclient_submitted\httpclient\cli.cpp
+	<iostream>
+	<sstream>
+	"cli.h"
+
