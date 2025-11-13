@@ -1,0 +1,16 @@
+*.depend
+*.layout
+
+*.o
+*.exe
+*.dll
+*.a
+*.lib
+
+*.idx
+
+bin/
+obj/
+Debug/
+Release/
+.cache/
